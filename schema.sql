@@ -48,3 +48,16 @@ CREATE TABLE IF NOT EXISTS fda_reactions (
     report_count INTEGER,           -- in wie vielen Meldungen sie vorkommt
     PRIMARY KEY (product_id, reaction)
 );
+
+-- Ergebnis der KI-Auswertung, ein Eintrag pro Kommentar
+CREATE TABLE IF NOT EXISTS classifications (
+    comment_id       TEXT PRIMARY KEY REFERENCES comments(comment_id),
+    topic            TEXT,     -- effect, side_effect, price_availability, usage_question, other, spam
+    sentiment        TEXT,     -- positive, neutral, negative
+    side_effect_flag INTEGER,  -- 1 = muss ein Mensch prüfen, 0 = nein
+    reason           TEXT,
+    source           TEXT,     -- llm, llm+keyword (Sicherheitsnetz), empty
+    text_hash        TEXT,     -- Fingerabdruck des Textes: ändert sich der Text, werten wir neu aus
+    model            TEXT,
+    classified_at    TEXT
+);

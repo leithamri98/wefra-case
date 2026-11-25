@@ -6,6 +6,7 @@ import sys
 
 import db
 import load
+import llm
 import fda
 
 if len(sys.argv) != 2:
@@ -18,5 +19,6 @@ con = db.verbinden()
 db.tabellen_anlegen(con)
 load.lieferung_laden(con, ordner)
 fda.fda_laden(con)
+llm.kommentare_auswerten(con)
 con.close()
 print("Fertig.") 
