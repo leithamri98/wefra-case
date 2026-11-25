@@ -7,18 +7,13 @@ Wir bekommen CSV-Dateien von einer Firma: Produkte, Kampagnen, Posts auf Instagr
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
-pip install pandas requests openai google-genai python-dotenv
+pip install -r requirements.txt
+cp .env.example .env
 ```
+In der `.env` die eigenen API-Keys eintragen. Mit `LLM_PROVIDER` wählt man den Anbieter
+(`groq` oder `gemini`). Bei `GROQ_MODEL` bzw. `GEMINI_MODEL` kann man mehrere Modelle mit
+Komma angeben: Ist eins überlastet, nimmt das Programm das nächste.
 
-Datei `.env` anlegen:
-
-```
-LLM_PROVIDER=groq
-GROQ_API_KEY=...
-GROQ_MODEL=openai/gpt-oss-120b,qwen/qwen3.8-27b,openai/gpt-oss-20b
-GEMINI_API_KEY=...
-GEMINI_MODEL=gemini-3.5-flash
-```
 
 Pipeline starten (eine Lieferung pro Aufruf):
 
@@ -28,6 +23,13 @@ python main.py data/delivery_2
 ```
 
 Ergebnis: `output/classified_comments.csv` und `output/report.html` (im Browser öffnen).
+
+Die Lieferungen müssen in der richtigen Reihenfolge laufen (erst delivery_1, dann delivery_2),
+weil Kommentare in delivery_2 auch auf Posts aus delivery_1 zeigen. Die Datenbank `wefra.db`
+wird beim ersten Start automatisch angelegt.
+
+Zum Testen kann man die KI auf wenige Kommentare begrenzen: `LLM_LIMIT=40 python main.py data/delivery_1`.
+Bonus A starten: `python compare.py`.
 
 ## Aufbau
 
@@ -80,11 +82,14 @@ erDiagram
 | HTML-Zeichen wie `&lt;3` und Leerzeichen am Rand | zurück in `<3` umgewandelt, Leerzeichen entfernt | der Text soll so aussehen, wie der Mensch ihn geschrieben hat |
 | Posts ohne Impressions | leer gelassen (NULL), nicht 0 | die Information fehlt, 0 wäre falsch |
 
+| delivery_2: dieselbe Kommentar-ID zweimal, einmal original und einmal bearbeitet (z. B. `CM000276`) | die neueste Version behalten (spätestes `edited_at`) | der bearbeitete Text ist aktuell und kann neue Infos enthalten, bei CM000276 kam „nauseous all night“ dazu |
+| delivery_2: Impressions wie `192.165` mit Punkt | in die Zahl 192165 umgewandelt | wie beim Budget: deutscher Tausenderpunkt |
+
 Beim amerikanischen Datum (`12/31/2025`) habe ich geprüft, dass der Monat zuerst steht: Die erste Zahl ist nie größer als 12.
 
 ## Kommentare zu Posts, die es nicht gibt
 
-25 Kommentare in delivery_1 zeigen auf Posts, die es im Export nicht gibt (z. B. `PO9682`).
+25 Kommentare in delivery_1 und 6 in delivery_2 zeigen auf Posts, die es im Export nicht gibt (z. B. `PO9682`).
 Die echten Posts heißen `PO0001` bis `PO0114`, deshalb sieht das nach einem Fehler im Export aus.
 Ich weiß aber nicht sicher, ob der Post gelöscht wurde, fehlt oder die ID falsch ist.
 
