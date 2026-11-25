@@ -104,7 +104,7 @@ CM000102,price_availability,negative,false,No side effect mentioned.
 CM000103,effect,positive,false,No side effect mentioned.
 CM000104,price_availability,positive,false,No side effect mentioned.
 CM000105,usage_question,neutral,false,No side effect mentioned.
-CM000106,usage_question,neutral,false,No side effect mentioned.
+CM000106,usage_question,neutral,false,"Asks about the maximum daily dosage, which is a usage question."
 CM000107,other,positive,false,"Comments on keeping the product handy, no side effect mentioned."
 CM000108,effect,negative,false,No side effect mentioned.
 CM000109,effect,positive,false,No side effect mentioned.
@@ -274,7 +274,7 @@ CM000272,effect,positive,false,No side effect mentioned.
 CM000273,effect,positive,false,No side effect mentioned.
 CM000274,effect,positive,false,No side effect mentioned.
 CM000275,effect,negative,false,No side effect mentioned.
-CM000276,side_effect,negative,true,Mentions dry mouth (desert-like mouth) as a side effect.
+CM000276,side_effect,negative,true,Mentions dry mouth and nausea after taking the tablet.
 CM000277,effect,positive,false,No side effects mentioned; talks about taste and product effectiveness.
 CM000278,other,neutral,false,No side effect mentioned.
 CM000279,effect,negative,false,No side effect mentioned.
@@ -404,7 +404,7 @@ CM000402,effect,positive,false,No side effect mentioned.
 CM000403,other,positive,false,No side effect mentioned.
 CM000404,spam,neutral,false,No side effect mentioned.
 CM000405,effect,negative,false,No side effect mentioned.
-CM000406,price_availability,positive,false,No side effect mentioned.
+CM000406,price_availability,positive,false,"The comment discusses the price and a discount, with no mention of side effects."
 CM000407,other,neutral,false,No side effect mentioned.
 CM000408,usage_question,neutral,false,No side effect is mentioned.
 CM000409,spam,neutral,false,No side effect mentioned.
@@ -515,7 +515,7 @@ CM000513,effect,negative,false,No side effect mentioned.
 CM000514,effect,positive,false,"The user reports falling asleep faster, which is the intended effect of the sleep aid."
 CM000515,price_availability,negative,false,No side effect mentioned.
 CM000516,usage_question,neutral,false,No side effect mentioned.
-CM000517,price_availability,negative,false,No side effect mentioned.
+CM000517,side_effect,negative,true,Mentions that the rash became worse after using the product.
 CM000518,effect,positive,false,No side effect is mentioned.
 CM000519,effect,positive,false,No side effect mentioned.
 CM000520,usage_question,neutral,false,No side effect mentioned.
@@ -530,8 +530,8 @@ CM000528,other,positive,false,No side effect mentioned.
 CM000529,effect,positive,false,No side effect mentioned.
 CM000530,side_effect,positive,true,Safety net: keyword 'side effect' found (LLM said: No side effect mentioned.)
 CM000531,other,positive,false,No side effect mentioned.
-CM000532,usage_question,positive,false,No side effect mentioned.
-CM000533,spam,neutral,false,No side effect mentioned.
+CM000532,side_effect,negative,true,Mentions extremely dry mouth and dizziness as side effects.
+CM000533,side_effect,negative,true,"Mentions developing small blisters at the application site, which is a skin reaction."
 CM000534,effect,negative,false,No side effect mentioned.
 CM000535,price_availability,negative,false,The user is complaining about the increase in the product's price.
 CM000536,effect,negative,false,No side effect mentioned.
@@ -804,7 +804,7 @@ CM000802,spam,neutral,false,No side effect mentioned.
 CM000803,usage_question,neutral,false,No side effect mentioned.
 CM000804,effect,positive,false,No side effect mentioned.
 CM000805,effect,positive,false,No side effect is mentioned.
-CM000806,effect,positive,false,No side effect mentioned.
+CM000806,effect,positive,false,Only mentions the intended therapeutic effect of stopping itching.
 CM000807,other,neutral,false,The comment is a social media tag/mention with no substantive content regarding the product or side effects.
 CM000808,effect,positive,false,No side effect mentioned.
 CM000809,effect,negative,false,No side effect mentioned.
@@ -870,7 +870,7 @@ CM000868,side_effect,negative,true,Mentions a burning sensation after use.
 CM000869,usage_question,neutral,false,No side effect mentioned.
 CM000870,effect,positive,false,No side effect mentioned.
 CM000871,usage_question,neutral,false,No side effect mentioned.
-CM000872,effect,positive,false,No side effect is mentioned.
+CM000872,effect,positive,false,No side effect mentioned.
 CM000873,side_effect,negative,true,"Mentions developing blisters at the application site, which is an unwanted skin reaction."
 CM000874,effect,positive,false,No side effect mentioned.
 CM000875,effect,negative,false,No side effect mentioned.
@@ -1161,9 +1161,9 @@ CM001159,effect,positive,false,No side effect mentioned.
 CM001160,effect,positive,false,No side effect mentioned.
 CM001161,price_availability,negative,false,No side effect mentioned.
 CM001162,other,neutral,false,Empty comment
-CM001163,effect,positive,false,No side effect mentioned.
+CM001163,effect,positive,false,Describes the intended benefit of improved sleep without mentioning side effects.
 CM001164,other,negative,false,No side effect mentioned.
-CM001165,usage_question,neutral,false,No side effect mentioned.
+CM001165,usage_question,neutral,false,The comment asks about safety during breastfeeding but does not mention any specific side effect or unwanted reaction.
 CM001166,side_effect,negative,true,Mentions a terrible headache after taking the tablets.
 CM001167,other,positive,false,No side effect mentioned.
 CM001168,effect,positive,false,No side effect mentioned.
@@ -1272,7 +1272,7 @@ CM001270,effect,negative,false,No side effect mentioned.
 CM001271,effect,negative,false,No side effect mentioned.
 CM001272,effect,positive,false,No side effect mentioned.
 CM001273,other,positive,false,No side effect mentioned.
-CM001274,effect,negative,false,No side effect mentioned.
+CM001274,effect,negative,false,"Complains about the texture (greasy) and lack of efficacy, not a physiological side effect."
 CM001275,effect,positive,false,No side effect mentioned.
 CM001276,usage_question,neutral,false,User is asking about the maximum duration of use without a break.
 CM001277,price_availability,neutral,false,No side effect mentioned.
@@ -1576,7 +1576,7 @@ CM001574,side_effect,negative,true,Mentions itching again after use.
 CM001575,side_effect,negative,true,Mentions burning sensation on skin after using Dermolyx.
 CM001576,other,neutral,false,Empty comment
 CM001577,spam,neutral,false,No side effect mentioned.
-CM001578,usage_question,neutral,false,No side effect mentioned.
+CM001578,side_effect,negative,true,Mentions suffering from constipation for days after using the product.
 CM001579,effect,positive,false,No side effect mentioned.
 CM001580,side_effect,negative,true,"Mentions increased kidney values, which could be a side effect."
 CM001581,other,positive,false,No side effect mentioned.
@@ -1683,7 +1683,7 @@ CM001681,effect,positive,false,No side effect mentioned.
 CM001682,spam,neutral,false,No side effect mentioned.
 CM001683,price_availability,neutral,false,No side effect mentioned.
 CM001684,other,neutral,false,No side effect mentioned.
-CM001685,usage_question,neutral,false,No side effect mentioned.
+CM001685,side_effect,negative,true,Mentions burning skin after using Dermolyx.
 CM001686,spam,neutral,false,No side effect mentioned.
 CM001687,usage_question,neutral,false,No side effect mentioned.
 CM001688,price_availability,neutral,false,User is asking about where to purchase the product.
@@ -1818,7 +1818,7 @@ CM001816,spam,neutral,false,No side effect is mentioned.
 CM001817,other,neutral,false,No side effect mentioned.
 CM001818,effect,negative,false,No side effect mentioned.
 CM001819,price_availability,negative,false,No side effect mentioned.
-CM001820,other,positive,false,No side effect mentioned; just a first‑comment note.
+CM001820,other,neutral,false,No side effect mentioned.
 CM001821,effect,positive,false,No side effect mentioned.
 CM001822,effect,positive,false,No side effect mentioned.
 CM001823,usage_question,neutral,false,No side effect mentioned.
@@ -2052,14 +2052,14 @@ CM002050,price_availability,negative,false,No side effect mentioned.
 CM002051,effect,positive,false,No side effect mentioned.
 CM002052,effect,negative,false,No side effect mentioned.
 CM002053,spam,neutral,false,No side effect mentioned.
-CM002054,effect,positive,false,No side effect mentioned.
+CM002054,effect,positive,false,"Praises the product for treating dry, itchy hands, which is the intended effect."
 CM002055,usage_question,neutral,false,"The comment asks about safety during pregnancy, which is a usage/dosage question."
 CM002056,other,positive,false,No side effect mentioned.
-CM002057,spam,neutral,false,No side effect mentioned.
+CM002057,spam,neutral,false,The comment is a giveaway promotion and unrelated to the product's effects or side effects.
 CM002058,effect,positive,false,No side effect mentioned.
 CM002059,other,positive,false,No side effect mentioned; just an excited first comment.
 CM002060,effect,positive,false,No side effect mentioned.
-CM002061,usage_question,neutral,false,"The user is asking about the frequency of use (dosage/schedule), which is a usage question, not a report of a side effect."
+CM002061,usage_question,neutral,false,"The comment asks about the frequency of use, without mentioning any side effects."
 CM002062,usage_question,neutral,false,No side effect mentioned.
 CM002063,effect,negative,false,No side effect mentioned.
 CM002064,other,positive,false,No side effect mentioned.
@@ -2101,7 +2101,7 @@ CM002099,usage_question,neutral,false,No side effect mentioned.
 CM002100,spam,neutral,false,No side effect mentioned.
 CM002101,effect,positive,false,No side effect mentioned.
 CM002102,effect,positive,false,No side effects mentioned; describes intended product efficacy.
-CM002103,usage_question,neutral,false,No side effect mentioned.
+CM002103,side_effect,negative,true,Reports red and swollen skin after using the cream.
 CM002104,other,positive,false,No side effect mentioned.
 CM002105,price_availability,negative,false,No side effect mentioned.
 CM002106,side_effect,negative,true,Mentions dry mouth and dizziness as side effects.
@@ -2149,7 +2149,7 @@ CM002147,price_availability,negative,false,No side effect mentioned.
 CM002148,effect,positive,false,No side effect mentioned.
 CM002149,other,neutral,false,No side effect mentioned.
 CM002150,effect,positive,false,No side effect mentioned.
-CM002151,side_effect,negative,true,Mentions redness and swelling of skin after using Dermolyx.
+CM002151,side_effect,negative,true,"Mentions redness, swelling, and blisters as adverse skin reactions."
 CM002152,effect,positive,false,No side effect mentioned.
 CM002153,other,positive,false,No side effect mentioned.
 CM002154,spam,negative,false,No side effect mentioned.
@@ -2265,7 +2265,7 @@ CM002263,effect,negative,false,No side effect mentioned.
 CM002264,usage_question,neutral,false,No side effect mentioned.
 CM002265,usage_question,neutral,false,No side effect mentioned.
 CM002266,effect,negative,false,No side effect mentioned.
-CM002267,effect,negative,false,No side effect mentioned.
+CM002267,side_effect,negative,true,Mentions experiencing a racing heart (Herzrasen) after using the product.
 CM002268,price_availability,negative,false,No side effect mentioned.
 CM002269,effect,positive,false,No side effect mentioned.
 CM002270,effect,positive,false,Reports that itching stopped within one day.
@@ -2331,7 +2331,7 @@ CM002329,effect,positive,false,No side effect mentioned.
 CM002330,side_effect,negative,true,Mentions heart racing after taking the product.
 CM002331,price_availability,neutral,false,No side effect mentioned.
 CM002332,effect,positive,false,No side effect mentioned.
-CM002333,spam,neutral,false,No side effect mentioned.
+CM002333,side_effect,negative,true,"Describes a metallic taste after taking Gastrelle, which is a side effect."
 CM002334,effect,positive,false,No side effect mentioned.
 CM002335,usage_question,neutral,false,No side effect mentioned.
 CM002336,price_availability,neutral,false,No side effect mentioned.
@@ -2431,7 +2431,7 @@ CM002429,side_effect,positive,true,"Mentions reduced urination, a possible side 
 CM002430,effect,positive,false,No side effect mentioned.
 CM002431,effect,positive,false,No side effect mentioned.
 CM002432,side_effect,negative,true,Mentions feeling sick after use.
-CM002433,side_effect,negative,true,Mentions thinner skin after using Dermolyx.
+CM002433,side_effect,negative,true,Mentions skin thinning and severe burning sensation as unwanted reactions.
 CM002434,usage_question,neutral,false,No side effect mentioned.
 CM002435,spam,neutral,false,The comment is a promotional link for earning money from home.
 CM002436,usage_question,neutral,false,No side effect mentioned.
@@ -2528,7 +2528,7 @@ CM002526,spam,neutral,false,No side effect mentioned.
 CM002527,effect,negative,false,No side effect mentioned.
 CM002528,price_availability,negative,false,No side effect mentioned.
 CM002529,effect,positive,false,No side effect mentioned.
-CM002530,usage_question,neutral,false,"The comment asks about suitability for babies, which is a usage question, and does not mention any side effects."
+CM002530,side_effect,negative,true,Mentions that the rash (Ausschlag) became worse after using the cream.
 CM002531,usage_question,neutral,false,No side effect mentioned.
 CM002532,spam,neutral,false,No side effect mentioned.
 CM002533,side_effect,neutral,true,Mentions tingling sensation after application.
@@ -2705,7 +2705,7 @@ CM002703,effect,positive,false,No side effect mentioned.
 CM002704,side_effect,negative,true,Mentions red spots (rash) on daughter.
 CM002705,other,positive,false,No side effect mentioned.
 CM002706,effect,positive,false,No side effect mentioned.
-CM002707,usage_question,neutral,false,No side effect mentioned.
+CM002707,usage_question,neutral,false,"The comment asks if the product is suitable for teenagers, without mentioning any side effects."
 CM002708,effect,negative,false,No side effect mentioned.
 CM002709,usage_question,neutral,false,No side effect mentioned.
 CM002710,other,neutral,false,No side effect mentioned.
@@ -2735,7 +2735,7 @@ CM002733,effect,negative,false,No side effect mentioned.
 CM002734,effect,negative,false,No side effect mentioned.
 CM002735,effect,positive,false,No side effect mentioned.
 CM002736,effect,positive,false,No side effect mentioned.
-CM002737,spam,neutral,false,No side effect mentioned.
+CM002737,side_effect,negative,true,"Mentions skin redness and swelling as an unwanted reaction, despite the spam content."
 CM002738,other,neutral,false,No side effect mentioned.
 CM002739,effect,positive,false,No side effect mentioned.
 CM002740,effect,positive,false,No side effect mentioned.
@@ -2799,7 +2799,7 @@ CM002797,effect,positive,false,No side effect mentioned.
 CM002798,side_effect,neutral,true,Mentions feeling sick after use.
 CM002799,spam,neutral,false,The comment is a cryptocurrency scam advertisement.
 CM002800,price_availability,negative,false,No side effect mentioned.
-CM002801,effect,positive,false,Product helped sleep well.
+CM002801,side_effect,negative,true,Mentions experiencing an extremely dry mouth and dizziness after taking the product.
 CM002802,usage_question,neutral,false,No side effect mentioned.
 CM002803,usage_question,neutral,false,Asks about the duration of use without a break.
 CM002804,effect,positive,false,No side effect mentioned.
@@ -2954,7 +2954,7 @@ CM002952,effect,positive,false,No side effect mentioned.
 CM002953,effect,negative,false,No side effect mentioned.
 CM002954,effect,positive,false,No side effect mentioned.
 CM002955,other,positive,false,No side effect mentioned.
-CM002956,effect,positive,false,No side effect mentioned.
+CM002956,side_effect,negative,true,Mentions bloating as an unwanted reaction to the medication.
 CM002957,effect,positive,false,No side effect is mentioned.
 CM002958,price_availability,negative,false,No side effect mentioned.
 CM002959,other,neutral,false,Empty comment
@@ -3029,3 +3029,437 @@ CM003027,spam,neutral,false,No side effect mentioned.
 CM003028,spam,neutral,false,No side effect mentioned.
 CM003029,spam,neutral,false,No side effect mentioned.
 CM003030,spam,neutral,false,No side effect mentioned.
+CM003031,usage_question,neutral,false,Asks if the cream can be applied to the face.
+CM003032,usage_question,neutral,false,"The comment asks if the product is suitable for teenagers, which is a usage question, and does not mention side effects."
+CM003033,other,positive,false,"The comment is general praise for the video content, not about the product's medical effects."
+CM003034,effect,positive,false,The comment praises the product's effectiveness without mentioning any adverse reactions.
+CM003035,effect,positive,false,"The comment confirms the product worked as intended to stop itching, with no mention of adverse effects."
+CM003036,effect,negative,false,The comment describes the duration of the product's efficacy (itch returning) rather than an unwanted side effect.
+CM003037,effect,negative,false,"Complains about the texture (greasy) and lack of efficacy, but does not mention a physiological side effect."
+CM003038,effect,positive,false,No side effect is mentioned.
+CM003039,effect,positive,false,"The comment describes successful sleep, which is the intended effect of the product."
+CM003040,spam,neutral,false,"Comment is a scam link for making money, unrelated to the products."
+CM003041,spam,neutral,false,No side effect mentioned.
+CM003042,usage_question,neutral,false,"The user is asking about the suitability of the product for babies, which is a question about usage and dosage."
+CM003043,effect,negative,false,"The user reports that the product did not help with their reflux, which is a statement about efficacy, not a side effect."
+CM003044,spam,neutral,false,The comment is a scam advertisement with a link to an unrelated website.
+CM003045,effect,positive,false,"The comment states the product helps with sleep problems, which is the intended effect, and mentions no side effects."
+CM003046,effect,positive,false,"Describes the cream as best for dry, itchy hands, indicating positive efficacy."
+CM003047,spam,neutral,false,"Comment is a scam link for making money, unrelated to the products."
+CM003048,usage_question,neutral,false,"The user is asking whether the cream can be applied to the face, which is a question about usage area."
+CM003049,other,neutral,false,No side effect mentioned.
+CM003050,effect,positive,false,"The comment describes the intended therapeutic benefit of stopping itching, which is not a side effect."
+CM003051,effect,positive,false,The comment praises the product's effectiveness without mentioning any adverse reactions.
+CM003052,spam,neutral,false,The comment is a crypto advertisement and unrelated to the products.
+CM003053,effect,positive,false,"Reports that the eczema spots have almost disappeared, indicating the product is working."
+CM003054,price_availability,neutral,false,The user is inquiring about where the product can be purchased (pharmacy vs. online).
+CM003055,usage_question,neutral,false,"The comment asks about suitability for babies, which is a usage question, and does not mention any side effects."
+CM003056,effect,negative,false,No side effect mentioned.
+CM003057,effect,positive,false,"The user reports having a quiet night for the first time in months, indicating the sleep aid is effective."
+CM003058,price_availability,neutral,false,"The comment discusses the product being sold out, which relates to availability."
+CM003059,side_effect,negative,true,Mentions skin redness and swelling after using Dermolyx.
+CM003060,effect,positive,false,"The comment praises the cream for dry, itchy hands, which is the intended effect."
+CM003061,usage_question,neutral,false,No side effect mentioned.
+CM003062,other,neutral,false,"Comment is a social interaction tag, unrelated to product usage or effects."
+CM003063,usage_question,neutral,false,"The comment asks about the order of application with moisturiser, not about side effects."
+CM003064,other,neutral,false,"The comment mentions seeing the product on TV but does not discuss effects, side effects, or usage."
+CM003065,effect,positive,false,No side effect mentioned.
+CM003066,effect,negative,false,"The comment states the product had no effect on the elbows, which is a lack of efficacy, not a side effect."
+CM003067,effect,positive,false,No side effect is mentioned in the comment.
+CM003068,effect,positive,false,"The user reports being able to sleep without scratching, indicating the cream effectively relieved the itching."
+CM003069,effect,negative,false,"The comment states the product was ineffective, which is a lack of effect rather than a side effect."
+CM003070,usage_question,neutral,false,The user is asking for instructions on when to apply the product relative to moisturiser.
+CM003071,effect,negative,false,No side effect mentioned.
+CM003072,effect,positive,false,"The comment describes successful sleep, which is the intended effect of the product."
+CM003073,usage_question,neutral,false,Asks about how to take the medication (chew vs swallow).
+CM003074,price_availability,negative,false,No side effect mentioned.
+CM003075,usage_question,neutral,false,The user is asking about the timing of administration.
+CM003076,price_availability,neutral,false,"The user is asking where the product can be purchased, which is a question about availability."
+CM003077,other,negative,false,"The comment expresses frustration with pharmaceutical advertising, not a product reaction."
+CM003078,effect,negative,false,"The user complains about the texture (greasy) and lack of efficacy, but does not describe a physiological side effect like irritation or rash."
+CM003079,effect,positive,false,"The comment describes the improvement of eczema, which is the intended therapeutic effect."
+CM003080,effect,positive,false,"The comment reports that eczema patches are gone, which is the intended therapeutic effect."
+CM003081,other,positive,false,"The comment expresses general satisfaction and habit of carrying the product, without mentioning specific effects or side effects."
+CM003082,price_availability,negative,false,"The comment complains about the price increase, which is a commercial issue, not a medical side effect."
+CM003083,effect,positive,false,"The user expresses gratitude for the product working quickly against heartburn, which is the intended therapeutic effect."
+CM003084,other,positive,false,The comment is a general reaction to a video and does not discuss the product's efficacy or safety.
+CM003085,effect,positive,false,"The user praises the cream for treating dry, itchy hands, which is the intended therapeutic effect."
+CM003086,usage_question,neutral,false,"The user is asking about combining the medication with alcohol, which is a usage query."
+CM003087,effect,positive,false,No side effect mentioned.
+CM003088,other,positive,false,The comment is a general compliment about a video and does not mention the product or any side effects.
+CM003089,price_availability,neutral,false,The user is asking about product packaging options and availability.
+CM003090,price_availability,negative,false,"The comment expresses dissatisfaction with the rising price, which is a commercial issue, not a medical one."
+CM003091,other,negative,false,"The comment expresses annoyance at perceived advertising, unrelated to product experience."
+CM003092,price_availability,neutral,false,"The comment asks about where to purchase the product, not about side effects."
+CM003093,price_availability,neutral,false,The comment asks about where the product can be purchased.
+CM003094,usage_question,neutral,false,No side effect mentioned.
+CM003095,usage_question,neutral,false,"The user is inquiring about safety for babies, which is a usage question rather than a reported side effect."
+CM003096,effect,positive,false,No side effect mentioned.
+CM003097,effect,positive,false,"The user reports sleeping well after taking the tablet, which is the intended effect."
+CM003098,spam,neutral,false,The comment is an advertisement for crypto signals and unrelated to the products.
+CM003099,effect,positive,false,"Mentions falling asleep faster, which is the intended effect of the sleep aid."
+CM003100,other,positive,false,The comment is a general compliment about a video and does not mention the product or any side effects.
+CM003101,effect,positive,false,"The user states they fall asleep faster, which is the intended therapeutic effect."
+CM003102,effect,positive,false,"The comment reports that eczema patches are disappearing, which is the desired outcome of the treatment."
+CM003103,usage_question,neutral,false,"The user is asking about suitability for a specific age group, not reporting a side effect."
+CM003104,side_effect,neutral,true,Mentions feeling nauseous after taking the product.
+CM003105,spam,neutral,false,The comment is an advertisement for crypto signals and unrelated to the products.
+CM003106,effect,positive,false,No side effect mentioned.
+CM003107,effect,positive,false,"Mentions stopping itching, which is the intended effect of the cream."
+CM003108,other,neutral,false,"The comment only mentions seeing the product on TV without discussing effects, price, or usage."
+CM003109,other,neutral,false,No side effect mentioned.
+CM003110,effect,negative,false,"The comment complains about the texture (greasy) and lack of efficacy, but does not mention a physiological side effect like irritation or rash."
+CM003111,other,positive,false,"The comment is a general reaction to a video and does not discuss the product's efficacy, side effects, or usage."
+CM003112,usage_question,neutral,false,"The comment asks whether to apply the cream before or after moisturizer, which is a usage question."
+CM003113,effect,positive,false,"The comment mentions the minty taste and that it works; taste is a sensory characteristic, not a side effect."
+CM003114,usage_question,neutral,false,The user is asking about the suitability of the product for a specific age group (teenagers).
+CM003115,usage_question,neutral,false,No side effect mentioned.
+CM003116,effect,positive,false,"The comment mentions falling asleep faster, which is the intended effect of the sleep aid, and no side effects are reported."
+CM003117,effect,positive,false,"The comment describes the improvement of eczema, which is the intended therapeutic effect, without mentioning side effects."
+CM003118,effect,positive,false,The comment describes the intended therapeutic effect of falling asleep faster.
+CM003119,usage_question,neutral,false,"The user is asking about the duration of use, which is a usage question."
+CM003120,effect,positive,false,"The comment states the user can sleep without scratching, indicating the product worked as intended."
+CM003121,price_availability,neutral,false,"The comment asks about where to purchase the product, not about side effects."
+CM003122,usage_question,neutral,false,The user is asking about the appropriate area of application for the cream.
+CM003123,effect,positive,false,No side effect mentioned.
+CM003124,usage_question,neutral,false,The user is asking about the maximum daily dosage.
+CM003125,effect,positive,false,No side effect is mentioned in the comment.
+CM003126,spam,neutral,false,The comment contains a promotional link and unrelated financial offer.
+CM003127,effect,positive,false,"The comment praises the cream for dry, itchy hands, which is the intended effect."
+CM003128,price_availability,positive,false,The comment discusses the sale price and expresses satisfaction with the value.
+CM003129,effect,positive,false,"Reports that heartburn disappeared quickly, which is the intended effect."
+CM003130,effect,negative,false,"The comment states the product did not work for reflux, which is a lack of efficacy, not a side effect."
+CM003131,usage_question,neutral,false,Asks about the duration of use without a break.
+CM003132,effect,positive,false,"The comment describes the product successfully stopping itching, which is the intended therapeutic effect."
+CM003133,other,neutral,false,The comment is about recognizing an actress and is unrelated to the medicine's properties or usage.
+CM003134,effect,positive,false,"The comment praises the speed of relief for acid reflux, which is the intended effect."
+CM003135,effect,positive,false,No side effect mentioned.
+CM003136,spam,neutral,false,No side effect is mentioned in the comment.
+CM003137,other,neutral,false,The comment is a generic congratulatory remark without specific product details.
+CM003138,other,neutral,false,No side effect is mentioned.
+CM003139,effect,positive,false,"Praises the effectiveness of the cream for dry, itchy hands."
+CM003140,other,positive,false,The comment is a general compliment about a video and does not mention product usage or effects.
+CM003141,other,neutral,false,No side effect is mentioned in the comment.
+CM003142,price_availability,neutral,false,The user is asking about larger package sizes and availability.
+CM003143,spam,neutral,false,The comment is unrelated to the product and appears to be promotional or spam content.
+CM003144,price_availability,neutral,false,The user is asking about product packaging options and availability.
+CM003145,spam,negative,false,"The comment complains about pharmaceutical advertising, which is unrelated to product usage or effects."
+CM003146,effect,positive,false,No side effect mentioned.
+CM003147,effect,positive,false,"The comment describes the intended relief of heartburn, which is the product's purpose."
+CM003148,effect,positive,false,No side effect mentioned.
+CM003149,effect,positive,false,"The comment describes the product's effectiveness in treating eczema, which is the intended purpose, not a side effect."
+CM003150,usage_question,neutral,false,The user is asking about the suitability of the product for a specific age group.
+CM003151,price_availability,negative,false,"The comment complains about the high price of the product, which is a commercial issue, not a medical side effect."
+CM003152,effect,positive,false,"The user praises the speed of relief for acid reflux, which is the intended effect."
+CM003153,spam,neutral,false,"The comment is a scam link promoting earning money from home, unrelated to the products."
+CM003154,side_effect,negative,true,"The comment mentions skin thinning, which is a known side effect of hydrocortisone cream."
+CM003155,other,neutral,false,The comment is a social interaction tag with no substantive content about the product.
+CM003156,usage_question,neutral,false,"The comment asks how to take the tablet (chew vs swallow), not about side effects."
+CM003157,effect,positive,false,"The comment mentions the taste and that it works, which are positive attributes, not side effects."
+CM003158,effect,positive,false,"The comment reports successful relief of itching, which is the product's primary purpose."
+CM003159,effect,positive,false,"The comment describes the intended therapeutic effect of stopping itching, which is not a side effect."
+CM003160,effect,negative,false,"The user reports that the product did not work (inefficacy), which is not a side effect."
+CM003161,usage_question,neutral,false,Asks about the maximum daily dosage.
+CM003162,usage_question,neutral,false,The user is asking about the frequency of use (every night vs. occasionally).
+CM003163,effect,positive,false,"The comment reports that the eczema spots have almost disappeared, which is the intended effect of the cream."
+CM003164,spam,neutral,false,"The comment is an advertisement for a money-making scheme and contains a suspicious link, unrelated to the medicine."
+CM003165,price_availability,negative,false,"The comment discusses the product being sold out, which is an availability issue."
+CM003166,usage_question,neutral,false,The comment asks about the appropriate area of application for the cream.
+CM003167,price_availability,positive,false,"The user is asking about larger package sizes, which relates to availability and purchasing options."
+CM003168,effect,negative,false,"The user states the cream had no effect on their elbows, which is a comment on efficacy."
+CM003169,effect,positive,false,"The comment describes the intended effect of stopping itching, which is the product's purpose."
+CM003170,effect,negative,false,"The comment complains about the texture (greasy) and lack of efficacy, but does not mention a physiological side effect."
+CM003171,price_availability,positive,false,No side effect mentioned.
+CM003172,side_effect,positive,true,"The comment explicitly mentions the absence of stomach problems, which is a potential side effect."
+CM003173,other,neutral,false,"The comment asks about the source of an advertisement and comments on the music, unrelated to the product's medical properties."
+CM003174,usage_question,neutral,false,No side effect mentioned.
+CM003175,effect,negative,false,No side effect mentioned.
+CM003176,side_effect,positive,true,"The user explicitly mentions the absence of stomach problems, which is a potential side effect of heartburn medication, thus flagging it for safety monitoring."
+CM003177,effect,positive,false,No side effect mentioned.
+CM003178,side_effect,negative,true,"The user mentions that burning returns after the initial relief, which is an unwanted reaction."
+CM003179,effect,positive,false,No side effect mentioned.
+CM003180,effect,positive,false,"The user reports that the eczema spots have almost disappeared, indicating the product is working as intended."
+CM003181,spam,neutral,false,The comment contains a scam link and unrelated financial promotion.
+CM003182,other,positive,false,No side effect mentioned.
+CM003183,other,positive,false,No side effect is mentioned.
+CM003184,effect,negative,false,"The comment compares the product unfavorably to an older remedy, stating the current one works worse, but mentions no side effects."
+CM003185,effect,negative,false,"The comment states the product failed to help with insomnia, which is a lack of efficacy, not a side effect."
+CM003186,spam,neutral,false,The comment is a crypto scam advertisement and unrelated to the medicines.
+CM003187,other,neutral,false,"The comment mentions seeing an advertisement on TV, which is unrelated to product usage or side effects."
+CM003188,spam,neutral,false,"Comment is an advertisement for cheap meds, unrelated to specific product feedback."
+CM003189,effect,positive,false,The user expresses satisfaction with the product's effectiveness after spicy food.
+CM003190,effect,positive,false,"The user praises the cream for treating dry, itchy hands, which is the intended use, without mentioning any side effects."
+CM003191,effect,neutral,false,"The comment describes the duration of the product's effectiveness, not a side effect."
+CM003192,other,neutral,false,The comment is too vague to determine a specific topic or sentiment.
+CM003193,effect,negative,false,The user reports that the product did not work for their condition.
+CM003194,spam,neutral,false,The comment is a scam link promoting online earnings.
+CM003195,usage_question,neutral,false,"The user is asking about the suitability of the product for babies, which is a usage question."
+CM003196,usage_question,neutral,false,The user is asking about the duration of use without a break.
+CM003197,usage_question,neutral,false,"The user is asking about usage during pregnancy, not reporting a specific adverse reaction."
+CM003198,effect,positive,false,"The comment describes falling asleep faster, which is the intended effect of the sleep aid."
+CM003199,usage_question,neutral,false,"The user is asking about the duration of use and breaks, which is a question about dosage and usage."
+CM003200,spam,neutral,false,"The comment promotes buying cheap meds without prescription, which is spam."
+CM003201,price_availability,negative,false,The comment complains about the price increase.
+CM003202,effect,positive,false,"The user reports successful relief from itching, which is the intended effect."
+CM003203,effect,positive,false,The comment praises the speed of the product's action on acid reflux.
+CM003204,effect,negative,false,"The comment states the product had no effect on the elbows, which is a lack of efficacy, not a side effect."
+CM003205,price_availability,negative,false,No side effect mentioned.
+CM003206,price_availability,negative,false,The user is complaining about the high price of the product.
+CM003207,effect,positive,false,The comment describes the intended therapeutic effect of stopping itching.
+CM003208,effect,negative,false,"The comment describes the return of the original symptom (itching) after the effect wears off, which is a lack of efficacy, not a new unwanted reaction."
+CM003209,other,neutral,false,"The user mentions seeing the product on TV and thanks the source, without discussing usage or effects."
+CM003210,other,neutral,false,"The comment mentions seeing the product on TV but does not provide feedback on efficacy, side effects, or usage."
+CM003211,price_availability,neutral,false,"Asks about larger package sizes, relating to availability/packaging."
+CM003212,other,positive,false,"The comment is a general reaction to a video and does not discuss the product's efficacy, side effects, or usage."
+CM003213,effect,negative,false,"The comment describes the return of the original symptom (burning) after a short period, indicating limited efficacy rather than a new side effect."
+CM003214,side_effect,positive,true,"The comment explicitly mentions the absence of stomach problems, which is a potential side effect."
+CM003215,price_availability,positive,false,"The comment mentions the product is sold out, indicating high demand/availability issues."
+CM003216,effect,positive,false,No side effect mentioned.
+CM003217,usage_question,neutral,false,No side effect mentioned.
+CM003218,price_availability,positive,false,"The user mentions buying the product on sale and finding it worth the price, focusing on cost and value."
+CM003219,usage_question,neutral,false,"The comment asks about the suitability of the product for babies, which is a question about usage/dosage."
+CM003220,other,neutral,false,Is a tag or mention to another user without specific product feedback.
+CM003221,side_effect,neutral,true,Mentions fear of dizziness but did not experience it.
+CM003222,effect,positive,false,"The user reports that the cream stopped the itching, which is the intended therapeutic effect, not a side effect."
+CM003223,effect,positive,false,"The user reports sleeping through the night, which is the intended effect of the sleep aid."
+CM003224,spam,neutral,false,No side effect mentioned.
+CM003225,price_availability,neutral,false,"The comment states the product is sold out in the user's city, which is an availability issue."
+CM003226,effect,negative,false,"The user states the product does not work, which is a comment on efficacy, not a side effect."
+CM003227,spam,neutral,false,No side effect is mentioned.
+CM003228,usage_question,neutral,false,"The comment asks about safety during pregnancy, which is a usage question, and does not describe an experienced side effect."
+CM003229,effect,positive,false,No side effect mentioned.
+CM003230,effect,positive,false,No side effect is mentioned in the comment.
+CM003231,other,positive,false,"The user states they always carry the product, implying satisfaction, but does not mention specific effects or side effects."
+CM003232,other,neutral,false,"The comment is about a person in the video, unrelated to the product's medical properties."
+CM003233,effect,positive,false,No side effect mentioned.
+CM003234,effect,positive,false,No side effect mentioned.
+CM003235,side_effect,negative,true,"The user mentions that burning returns after the initial relief, which is an unwanted reaction."
+CM003236,other,negative,false,No side effect mentioned.
+CM003237,effect,negative,false,No side effect mentioned.
+CM003238,price_availability,negative,false,States that the product is sold out in their city.
+CM003239,usage_question,neutral,false,Asks about the appropriate area of application for the product.
+CM003240,effect,positive,false,No side effect mentioned.
+CM003241,spam,neutral,false,"The comment tags another user and includes a generic emoji, appearing to be engagement bait or unrelated promotion rather than product feedback."
+CM003242,effect,positive,false,"The user states they fall asleep faster, which is the intended purpose of the sleep aid."
+CM003243,price_availability,negative,false,States that the product is sold out in their city.
+CM003244,spam,neutral,false,The comment is a promotional giveaway link and unrelated to the products or their effects.
+CM003245,other,neutral,false,The comment is a social interaction tag with no substantive content about the product.
+CM003246,effect,positive,false,The comment describes the intended therapeutic effect of relieving heartburn.
+CM003247,other,neutral,false,"The comment is about the appearance of an actress in an ad, unrelated to the medicine's effects or side effects."
+CM003248,other,positive,false,The comment is a general recommendation without specific details on effects or side effects.
+CM003249,side_effect,negative,true,"The comment mentions burning returning after the initial relief, indicating an unwanted reaction."
+CM003250,side_effect,negative,true,"The user mentions experiencing a strange metallic taste for hours after taking the medication, which is an unwanted reaction."
+CM003251,effect,positive,false,"The comment expresses satisfaction with having the product available, implying it works well, without mentioning any adverse reactions."
+CM003252,price_availability,negative,false,"The comment complains about a price increase, which relates to cost."
+CM003253,effect,positive,false,No side effect mentioned.
+CM003254,effect,positive,false,"The user reports quick relief from heartburn, which is the intended effect, with no mention of side effects."
+CM003255,other,positive,false,"The comment refers to a video, which is unrelated to the product's medical effects or side effects."
+CM003256,price_availability,neutral,false,"The user is inquiring about larger package sizes, which is a question about product availability and format."
+CM003257,effect,positive,false,"The user reports that their eczema spots are almost gone, indicating the product is working as intended."
+CM003258,usage_question,neutral,false,"The comment asks about dosage frequency, not about side effects."
+CM003259,other,positive,false,"The comment is a generic reaction to a video, unrelated to the product's medical properties."
+CM003260,effect,positive,false,"The user describes the product as a lifesaver for heartburn after spicy food, indicating positive efficacy."
+CM003261,other,neutral,false,No side effect mentioned.
+CM003262,effect,positive,false,Mentions taste and efficacy without reporting any unwanted reactions.
+CM003263,usage_question,positive,false,No side effect is mentioned.
+CM003264,price_availability,negative,false,No side effect is mentioned.
+CM003265,price_availability,negative,false,No side effect mentioned.
+CM003266,effect,positive,false,"The comment highlights the product's effectiveness in stopping itching, which is the desired outcome, not a side effect."
+CM003267,effect,negative,false,"The user states the product had no effect on their elbows, which is a complaint about efficacy, not a side effect."
+CM003268,effect,negative,false,"The user states the product did not work for their condition, which is a lack of efficacy, not a side effect."
+CM003269,effect,negative,false,"The user complains about the texture (too greasy) and lack of efficacy, which are product attributes, not side effects."
+CM003270,effect,positive,false,"The user expresses relief that they can sleep without scratching, indicating the product is effective."
+CM003271,effect,positive,false,No side effect is mentioned.
+CM003272,usage_question,neutral,false,No side effect is mentioned.
+CM003273,effect,positive,false,"The user reports that the heartburn was relieved quickly, which is the intended effect of the product."
+CM003274,usage_question,neutral,false,"The user is asking about combining the medication with alcohol, which is a usage inquiry."
+CM003275,other,positive,false,"The user expresses a habit of carrying the product and recommends it, without mentioning specific effects or side effects."
+CM003276,effect,positive,false,"The user mentions the minty taste and that it works; taste is a sensory characteristic, not a side effect."
+CM003277,effect,negative,false,No side effect mentioned.
+CM003278,effect,negative,false,"The user complains that the product is too greasy and ineffective, which relates to efficacy and texture, not a medical side effect."
+CM003279,effect,positive,false,No side effect mentioned.
+CM003280,usage_question,neutral,false,"Asks about safety during pregnancy, which is a usage inquiry rather than a reported side effect."
+CM003281,effect,positive,false,"The user reports sleeping well after taking the tablet, which is the intended effect of the sleep aid, with no mention of grogginess or other side effects."
+CM003282,effect,positive,false,The comment describes the intended therapeutic effect of sleeping through the night without mentioning any adverse reactions.
+CM003283,side_effect,negative,true,Mentions developing small blisters where the cream was applied.
+CM003284,effect,positive,false,"The comment describes successful sleep, which is the intended effect, without mentioning unwanted reactions."
+CM003285,side_effect,positive,true,"Mentions grogginess, which is a potential side effect, even though it did not occur."
+CM003286,effect,positive,false,No side effect mentioned.
+CM003287,price_availability,neutral,false,Mentions the product being sold out in the user's city.
+CM003288,effect,negative,false,"The comment states the product had no effect on the elbows, which is a lack of efficacy, not a side effect."
+CM003289,price_availability,positive,false,"The comment discusses the price and value for money, not side effects."
+CM003290,effect,negative,false,States that the product made no difference after two weeks.
+CM003291,price_availability,negative,false,No side effect mentioned.
+CM003292,effect,negative,false,No side effect is mentioned.
+CM003293,side_effect,negative,true,"The user reports a persistent strange metallic taste, which is an unwanted sensory reaction and potential side effect."
+CM003294,effect,positive,false,"States the product works for sleep problems, which is the intended effect."
+CM003295,usage_question,neutral,false,"The user is asking about the correct order of application with moisturizer, which is a usage question."
+CM003296,effect,positive,false,"The comment praises the quick relief of heartburn, which is the intended effect."
+CM003297,other,positive,false,The comment discusses the music in an advertisement and is unrelated to the product's medical effects or side effects.
+CM003298,other,negative,false,"The user is expressing annoyance at seeing a pharmaceutical advertisement, not discussing the product itself."
+CM003299,other,neutral,false,The comment is a tag to another user and contains no information about the product or side effects.
+CM003300,spam,neutral,false,"The comment is an advertisement for cheap medications, likely a scam or unauthorized seller."
+CM003301,effect,positive,false,"The user states the product is a lifesaver after spicy food, indicating it effectively relieves heartburn, which is the intended purpose."
+CM003302,effect,negative,false,States that the cream had no effect on the elbows.
+CM003303,effect,positive,false,No side effect mentioned.
+CM003304,spam,neutral,false,Promotes an unrelated giveaway and asks for followers.
+CM003305,usage_question,neutral,false,"The comment asks about the duration of use without a break, which is a usage question."
+CM003306,other,neutral,false,Empty comment
+CM003307,effect,positive,false,"The comment states that the itching stopped, which is the intended therapeutic effect, not a side effect."
+CM003308,effect,positive,false,"The user states the product saves them after spicy food, indicating positive efficacy without side effects."
+CM003309,effect,negative,false,No side effect mentioned.
+CM003310,spam,neutral,false,No side effect mentioned.
+CM003311,usage_question,neutral,false,"The user is asking about the maximum daily dosage, which is a question about usage and dosage."
+CM003312,effect,positive,false,The comment describes the intended therapeutic effect of sleeping through the night.
+CM003313,effect,positive,false,"The user reports that their eczema spots are almost gone, confirming the product's effectiveness."
+CM003314,other,positive,false,"General positive reaction to a video, not specific to product effects or side effects."
+CM003315,effect,positive,false,"The user reports sleeping well, which is the intended effect of the sleep aid, not a side effect."
+CM003316,effect,negative,false,"The comment states the product had no effect on the elbows, which is a lack of efficacy, not a side effect."
+CM003317,side_effect,negative,true,Mentions feeling sick after taking the product.
+CM003318,effect,negative,false,"The comment states the product did not help with reflux, which is a lack of efficacy, not a side effect."
+CM003319,other,neutral,false,The comment is about recognizing an actress and is unrelated to the medicine's properties or usage.
+CM003320,other,positive,false,The comment expresses a habit of carrying the product but does not describe its effect or any side effects.
+CM003321,usage_question,neutral,false,No side effect is mentioned in the comment.
+CM003322,price_availability,neutral,false,No side effect is mentioned in the comment.
+CM003323,other,neutral,false,The comment is a social interaction tagging another user and contains no information about the product's effects or usage.
+CM003324,side_effect,positive,true,"The comment mentions side effects (states there are none), so it is flagged."
+CM003325,side_effect,negative,true,The user reports severe burning on the skin after using the cream.
+CM003326,effect,negative,false,"The comment states the product did not work for reflux, which is a lack of efficacy."
+CM003327,price_availability,negative,false,Complains about the price increase.
+CM003328,effect,positive,false,"The user expresses satisfaction with having the product available, implying it works well for them, without mentioning side effects."
+CM003329,effect,positive,false,Confirms that the product works for sleep problems.
+CM003330,usage_question,neutral,false,No side effect mentioned.
+CM003331,side_effect,negative,true,Mentions burning sensation ('brennt es') which is an unwanted reaction.
+CM003332,other,neutral,false,The comment is a social media tag/mention with no content related to the medicine.
+CM003333,side_effect,negative,true,"The user reports burning skin, which is an unwanted reaction and potential side effect."
+CM003334,effect,positive,false,Describes the intended therapeutic effect of falling asleep faster.
+CM003335,effect,positive,false,"The comment describes the rapid relief of heartburn, which is the intended purpose of the medication."
+CM003336,effect,positive,false,No side effect mentioned.
+CM003337,effect,positive,false,"The user reports that the itching stopped, which is the intended therapeutic effect."
+CM003338,other,positive,false,No side effect is mentioned in the comment.
+CM003339,effect,positive,false,No side effect mentioned.
+CM003340,other,neutral,false,No side effect mentioned.
+CM003341,side_effect,positive,true,"The comment mentions 'no reaction' on sensitive skin, which refers to the absence of a potential side effect like irritation or rash."
+CM003342,spam,neutral,false,"The comment is a complaint about advertising, not a medical reaction."
+CM003343,usage_question,neutral,false,No side effect mentioned.
+CM003344,side_effect,positive,true,"The comment explicitly mentions 'feeling groggy', which is a potential side effect, even though the user reports it did not occur."
+CM003345,effect,positive,false,"The user reports that the product successfully helped with their sleep problems, which is the intended effect."
+CM003346,other,neutral,false,"The comment is about the appearance of an actress in an ad, unrelated to the product's medical aspects."
+CM003347,price_availability,negative,false,"The comment reports that the product is sold out, which is an availability issue."
+CM003348,effect,negative,false,"The comment reports that the product failed to work (inefficacy), not that it caused an unwanted reaction."
+CM003349,effect,negative,false,"The user compares the product unfavorably to another, implying it is less effective."
+CM003350,price_availability,neutral,false,"The comment discusses the product being sold out, which is an availability issue, not a side effect."
+CM003351,other,neutral,false,No side effect mentioned.
+CM003352,effect,negative,false,"The user states the product does not work, which is a lack of efficacy, not a side effect."
+CM003353,price_availability,negative,false,"The comment reports that the product is sold out, which is an availability issue, not a side effect."
+CM003354,effect,negative,false,"The comment describes the product's limited duration of action, not a side effect."
+CM003355,effect,positive,false,"The user states they can finally sleep without scratching, which describes the intended therapeutic effect of the cream."
+CM003356,usage_question,neutral,false,"The user is asking about suitability for a specific age group, which is a usage/dosage question."
+CM003357,usage_question,neutral,false,The user is asking about the correct order of application with moisturizer.
+CM003358,price_availability,negative,false,The comment complains about the high price of the product.
+CM003359,usage_question,neutral,false,The user is asking about the correct order of application relative to moisturizer.
+CM003360,usage_question,neutral,false,"The user is asking about the appropriate area of application, which is a usage question."
+CM003361,effect,positive,false,"The comment describes the intended therapeutic effect of stopping itching, which is not a side effect."
+CM003362,usage_question,neutral,false,The comment asks about safety and usage during pregnancy.
+CM003363,usage_question,neutral,false,Asks about the duration of use without a break.
+CM003364,other,positive,false,"Comments on a video, unrelated to product efficacy or safety."
+CM003365,usage_question,neutral,false,The user is asking about combining the medication with alcohol.
+CM003366,side_effect,negative,true,"The comment mentions 'burning' returning, which is an unwanted skin reaction and potential side effect."
+CM003367,price_availability,neutral,false,"The comment asks about larger package sizes, which relates to availability and product options."
+CM003368,effect,positive,false,The comment describes the intended therapeutic effect of reducing eczema spots.
+CM003369,price_availability,negative,false,"The comment complains about a price increase, which is not a side effect."
+CM003370,side_effect,negative,true,Mentions severe burning sensation on the skin after using the cream.
+CM003371,effect,positive,false,The user expresses satisfaction with the product's ability to stop itching and allow sleep.
+CM003372,side_effect,negative,true,"Mentions that the rash got worse, indicating an adverse reaction to the cream."
+CM003373,price_availability,negative,false,"The comment complains about the price increase, which is unrelated to product safety or efficacy."
+CM003374,effect,positive,false,Mentions taste and efficacy without reporting any unwanted reactions.
+CM003375,effect,positive,false,"The comment reports that the itching stopped, which is the intended therapeutic effect."
+CM003376,side_effect,negative,true,"Mentions confusion the next day, which is a potential cognitive side effect."
+CM003377,effect,positive,false,No side effect mentioned.
+CM003378,effect,negative,false,"The comment complains about the texture and lack of efficacy, not a medical side effect."
+CM003379,price_availability,negative,false,No side effect mentioned.
+CM003380,spam,neutral,false,No side effect mentioned.
+CM003381,usage_question,neutral,false,"The user is asking about the safety of using the product during pregnancy, which is a usage inquiry."
+CM003382,spam,neutral,false,The comment is an unrelated cryptocurrency advertisement.
+CM003383,price_availability,positive,false,The comment mentions buying the product on sale and that it is worth it.
+CM003384,usage_question,neutral,false,"The user is asking if the product is safe/appropriate for teenagers, which is a usage question."
+CM003385,effect,positive,false,No side effect mentioned.
+CM003386,other,neutral,false,"The comment mentions seeing an advertisement on TV, which is unrelated to product usage or effects."
+CM003387,usage_question,neutral,false,"The comment asks about combining the medication with alcohol, which is a usage question."
+CM003388,effect,positive,false,No side effect mentioned.
+CM003389,other,neutral,false,"Comment discusses the advertisement music, not the product's effects or side effects."
+CM003390,effect,positive,false,No side effect mentioned.
+CM003391,price_availability,neutral,false,"The user is asking about package size and availability, which relates to purchasing options, not medical effects."
+CM003392,usage_question,neutral,false,"The user is asking about the duration of use without a break, which is a dosage/usage question."
+CM003393,effect,positive,false,"The comment reports successful treatment of eczema, which is the intended therapeutic effect."
+CM003394,effect,positive,false,"The comment describes the intended therapeutic benefit of stopping itching and improving sleep, with no mention of adverse reactions."
+CM003395,effect,neutral,false,No side effect mentioned.
+CM003396,side_effect,negative,true,"The user reports red spots on the face, which indicates a potential skin reaction or allergic response to the cream."
+CM003397,price_availability,negative,false,States that the product is sold out in their city.
+CM003398,other,neutral,false,Empty comment
+CM003399,effect,positive,false,"Praises the product's effectiveness on dry, itchy hands."
+CM003400,spam,neutral,false,The comment is an advertisement for earning money and contains a suspicious link.
+CM003401,usage_question,neutral,false,The user is asking for instructions on how to take the medication (chew vs. swallow).
+CM003402,usage_question,neutral,false,The user is asking about the order of application with moisturiser.
+CM003403,spam,negative,false,"The comment is a complaint about advertising, not a medical reaction."
+CM003404,effect,positive,false,"The user thanks the product for providing a quiet night of sleep, indicating positive efficacy."
+CM003405,side_effect,negative,true,Mentions itching again after use.
+CM003406,price_availability,neutral,false,Inquires about the availability of a larger package size.
+CM003407,effect,positive,false,"The user reports that the itching stopped, which is the intended therapeutic effect of the cream."
+CM003408,effect,negative,false,"The comment states there was no difference after two weeks, indicating a lack of efficacy rather than a side effect."
+CM003409,other,neutral,false,The comment states where the user saw the product but does not provide feedback on its use or effects.
+CM003410,effect,negative,false,"The user reports that the product failed to help them sleep, which is a lack of efficacy rather than a side effect."
+CM003411,effect,positive,false,"The user states they fall asleep faster, which is the intended effect of the sleep aid."
+CM003412,effect,positive,false,No side effect mentioned.
+CM003413,effect,positive,false,No side effect mentioned.
+CM003414,usage_question,neutral,false,"The comment asks if the product is suitable for teenagers, which is a usage question."
+CM003415,price_availability,negative,false,"The comment reports that the product is sold out, which is an availability issue."
+CM003416,usage_question,neutral,false,"The user is asking for instructions on how to consume the tablet (chew vs. swallow), which is a usage question."
+CM003417,other,neutral,false,The comment is an ambiguous update ('first!') with no clear context regarding the product's performance or issues.
+CM003418,price_availability,neutral,false,"The user is asking about product packaging size and availability, not about health effects."
+CM003419,effect,positive,false,"The user reports improved sleep onset, which is the intended therapeutic effect of the sleep aid."
+CM003420,effect,positive,false,"The user states the itching stopped, which is the intended purpose of the hydrocortisone cream, not a side effect."
+CM003421,effect,positive,false,"The user states the product helps with heartburn after spicy food, indicating effectiveness."
+CM003422,other,neutral,false,"The comment is about a celebrity and is unrelated to the product's efficacy, safety, or availability."
+CM003423,usage_question,neutral,false,"The comment asks about the order of application relative to moisturizer, which is a usage question."
+CM003424,price_availability,negative,false,Complains about the price increase.
+CM003425,other,neutral,false,Empty comment
+CM003426,effect,negative,false,"The comment complains about the texture (too greasy) and lack of efficacy, but does not describe a physiological side effect like rash or burning."
+CM003427,usage_question,neutral,false,Asks whether to chew or swallow the tablets.
+CM003428,spam,neutral,false,No side effect is mentioned.
+CM003429,effect,positive,false,No side effect mentioned.
+CM003430,usage_question,neutral,false,No side effect mentioned.
+CM003431,other,neutral,false,"Comment discusses the advertisement music, not the product's effects or side effects."
+CM003432,side_effect,negative,true,"The user reports developing small blisters at the application site, which is a skin reaction."
+CM003433,other,neutral,false,Empty comment
+CM003434,effect,positive,false,"Reports having a quiet night's sleep, which is the intended effect."
+CM003435,effect,negative,false,"The comment mentions the product is greasy and ineffective; 'greasy' is a texture complaint, not a physiological side effect."
+CM003436,other,neutral,false,"The comment asks about an advertisement and mentions music, which is unrelated to the medicinal properties or side effects of the product."
+CM003437,effect,positive,false,"The user reports sleeping through the night, which is the desired outcome of the sleep aid, not a side effect."
+CM003438,usage_question,neutral,false,"The comment asks about safety during pregnancy, which is a usage question, not a report of a side effect."
+CM003439,usage_question,neutral,false,No side effect mentioned.
+CM003440,price_availability,neutral,false,"The comment asks about where to purchase the product, not about any physical reaction."
+CM003441,price_availability,neutral,false,"The comment reports that the product is sold out, which relates to availability."
+CM003442,usage_question,neutral,false,"The user describes their habit of carrying the medication, which relates to usage patterns but does not mention effects or side effects."
+CM003443,other,neutral,false,Empty comment
+CM003444,spam,neutral,false,The comment is an unrelated advertisement for a giveaway.
+CM003445,other,neutral,false,No side effect is mentioned in the comment.
+CM003446,effect,positive,false,"The comment praises the cream for relieving itching, which is the intended therapeutic effect, not a side effect."
+CM003447,effect,negative,false,"The user complains that the product is too greasy and ineffective, which relates to efficacy and texture, not a medical side effect."
+CM003448,other,neutral,false,No side effect mentioned.
+CM003449,spam,neutral,false,"The comment contains a user tag and a hashtag, typical of promotional or spammy social media behavior."
+CM003450,effect,negative,false,"The comment states the product did not work for reflux, which is a lack of efficacy."
+CM003451,spam,neutral,false,No side effect mentioned.
+CM003452,other,neutral,false,"The comment mentions seeing the product on TV, which is unrelated to product performance or side effects."
+CM003453,other,neutral,false,"The comment is a generic expression of being first, likely in a queue or thread, and contains no product-specific information."
+CM003454,effect,positive,false,"The comment praises the cream for dry, itchy hands, which is the intended effect, and mentions no side effects."
+CM003455,spam,neutral,false,The comment is an unrelated advertisement for a giveaway.
+CM003456,spam,neutral,false,The comment is an advertisement for a money-making scheme and contains a suspicious link.
+CM003457,effect,positive,false,"The user reports successful relief from itching, which is the intended effect."
+CM003458,usage_question,neutral,false,"The user is asking about the duration of use without a break, which is a usage question."
+CM003459,spam,neutral,false,No side effect mentioned.
+CM003460,spam,neutral,false,The comment is a general remark about pharmaceutical advertising and does not mention any specific product reaction or side effect.
+CM003461,spam,neutral,false,The comment is a scam advertisement with a link to an unrelated website.
+CM003462,spam,neutral,false,The comment is an unrelated advertisement for a money-making scheme.
+CM003463,spam,neutral,false,Contains a promotional link and unrelated financial claim.
+CM003464,spam,neutral,false,No side effect mentioned.

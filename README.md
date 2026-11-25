@@ -100,13 +100,48 @@ trotzdem in die Prüfliste.
 
 ## Die KI-Auswertung
 
-<!-- Pakete von 20, Prompt in prompt.txt, Sicherheitsnetz mit Stichwörtern,
-     Fingerabdruck (Hash) -> nur neue/geänderte Kommentare, Wechsel Gemini -> Groq -->
+- Die Kommentare gehen in Paketen von 10 an die KI. So bleibe ich im kostenlosen Limit.
+- Der Prompt steht in `prompt.txt`. Die wichtigste Regel darin: lieber einmal zu viel
+  als eine Nebenwirkung übersehen. Wenn eine Nebenwirkung erwähnt wird, ist das Thema
+  immer `side_effect`.
+- **Sicherheitsnetz:** Nach der KI prüft eine Stichwortliste (z. B. „übel“, „headache“,
+  „Herzrasen“). Steht so ein Wort im Kommentar und die KI sagt „keine Nebenwirkung“,
+  wird der Kommentar trotzdem markiert. In delivery_1 ist das 7-mal passiert.
+- **Nur neue oder geänderte Kommentare:** Für jeden Text speichere ich einen Hash
+  (Fingerabdruck). Beim nächsten Start bekommt die KI nur Kommentare ohne Auswertung
+  oder mit geändertem Hash. Bei delivery_2 waren das 464 von 503.
+- **Ausfälle:** Zuerst habe ich Gemini benutzt. Gemini war am Tag der Auswertung bei
+  allen Modellen überlastet (Fehler 503). Deshalb kann das Programm jetzt auch Groq
+  benutzen (`LLM_PROVIDER` in der `.env`). Bei Fehlern versucht es das nächste Modell
+  aus der Liste. Welches Modell welchen Kommentar bewertet hat, steht in der Spalte `model`.
+- Leere Kommentare gehen nicht an die KI, sie bekommen automatisch `other`.
+
+**Vergleich mit den Team-Labels (Bonus A, `compare.py`):**
+Thema 95 %, Stimmung 90 %, Nebenwirkung 100 % gleich, **0 übersehene Nebenwirkungen**.
+Die 2 Unterschiede: „Wer hat die Werbung gemacht? Musik ist super“ hat die KI als Spam
+eingeordnet, weil das Wort „Werbung“ vorkommt. „Felt a bit sick … probably the pizza“
+hat sie als neutral statt negativ bewertet, weil der Kommentar gemischt ist.
+Die Stichprobe hat nur 20 Kommentare, das ist also nur ein grober Hinweis.
 
 ## openFDA
 
-<!-- Wie abgefragt (count statt alle Berichte), und die Einschränkung -->
+Pro Produkt frage ich openFDA mit dem Wirkstoff (z. B. `diphenhydramine`). Ich lade keine
+einzelnen Berichte herunter, sondern lasse openFDA mit `count` zählen und speichere die
+Top 10 in der Tabelle `fda_reactions`. Für Produkte, die schon Daten haben, frage ich
+nicht nochmal.
+
+Einschränkung: openFDA zählt jeden Bericht, in dem der Wirkstoff vorkommt, auch wenn der
+Patient viele andere Medikamente genommen hat. Deshalb stehen oben Einträge wie
+„off label use“ oder „drug ineffective“, die keine echten Nebenwirkungen sind. Die Zahlen
+zeigen Meldungen, keine bewiesenen Ursachen.
 
 ## Was ich mit mehr Zeit machen würde
 
-<!-- 3–5 Punkte -->
+- Verneinungen besser erkennen („keine Nebenwirkungen“, „nichts davon“). Im Moment
+  landen solche Kommentare als Fehlalarm in der Prüfliste.
+- Bei openFDA Einträge wie „off label use“ herausfiltern und nur Berichte nehmen,
+  in denen der Wirkstoff als Verdacht gemeldet ist.
+- Kommentare ohne Post neu zuordnen, wenn der Post in einer späteren Lieferung kommt.
+- Automatische Tests für `clean.py` (z. B. für jedes Datumsformat).
+- Eine Webseite mit Filtern (z. B. nach Produkt oder Plattform) mit Flask oder Streamlit.
+- Mehr Kommentare vom Team labeln lassen, um die KI besser zu prüfen.

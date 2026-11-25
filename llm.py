@@ -14,7 +14,7 @@ from dotenv import load_dotenv
 load_dotenv()
 
 ANBIETER = os.environ.get("LLM_PROVIDER", "groq")   # "groq" oder "gemini"
-PAKET_GROESSE = 20     # so viele Kommentare pro Anfrage an die KI
+PAKET_GROESSE = 10     # so viele Kommentare pro Anfrage an die KI
 PAUSE_SEKUNDEN = 4     # Pause zwischen den Anfragen (kostenloses Limit)
 VERSUCHE = 6           # bei Fehlern (Überlastung, Limit) so oft wiederholen
 
