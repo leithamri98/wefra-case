@@ -1,0 +1,12 @@
+# Python-Umgebung und Cache
+.venv/
+__pycache__/
+
+# Geheimer API-Key
+.env
+
+# Datenbank wird vom Programm erzeugt
+*.db
+
+# Mac-Dateien aus der ZIP
+.DS_Store
