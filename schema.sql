@@ -39,3 +39,12 @@ CREATE TABLE IF NOT EXISTS comments (
     comment_text    TEXT,
     likes           INTEGER
 );
+
+-- Häufigste Nebenwirkungen laut openFDA, pro Produkt
+CREATE TABLE IF NOT EXISTS fda_reactions (
+    product_id   TEXT NOT NULL REFERENCES products(product_id),
+    ingredient   TEXT NOT NULL,     -- wonach wir bei openFDA gesucht haben
+    reaction     TEXT NOT NULL,     -- z. B. DROWSINESS
+    report_count INTEGER,           -- in wie vielen Meldungen sie vorkommt
+    PRIMARY KEY (product_id, reaction)
+);

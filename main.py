@@ -6,6 +6,7 @@ import sys
 
 import db
 import load
+import fda
 
 if len(sys.argv) != 2:
     print("Bitte so starten: python main.py data/delivery_1")
@@ -16,5 +17,6 @@ ordner = sys.argv[1]
 con = db.verbinden()
 db.tabellen_anlegen(con)
 load.lieferung_laden(con, ordner)
+fda.fda_laden(con)
 con.close()
 print("Fertig.") 
