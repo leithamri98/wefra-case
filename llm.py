@@ -1,6 +1,7 @@
 # llm.py
-# Lässt die KI (Gemini) jeden Kommentar einordnen: Thema, Stimmung, Nebenwirkung ja/nein.
+# Lässt eine KI jeden Kommentar einordnen: Thema, Stimmung, Nebenwirkung ja/nein.
 # Es werden nur Kommentare geschickt, die neu sind oder deren Text sich geändert hat.
+# Anbieter (Groq oder Gemini) und Modelle stehen in der .env-Datei.
 
 import hashlib
 import json
@@ -9,13 +10,13 @@ import time
 from datetime import datetime
 
 from dotenv import load_dotenv
-from google import genai
 
 load_dotenv()
 
+ANBIETER = os.environ.get("LLM_PROVIDER", "groq")   # "groq" oder "gemini"
 PAKET_GROESSE = 20     # so viele Kommentare pro Anfrage an die KI
 PAUSE_SEKUNDEN = 4     # Pause zwischen den Anfragen (kostenloses Limit)
-VERSUCHE = 3           # bei Fehlern (z. B. 503 Überlastung) so oft wiederholen
+VERSUCHE = 6           # bei Fehlern (Überlastung, Limit) so oft wiederholen
 
 TOPICS = {"effect", "side_effect", "price_availability", "usage_question", "other", "spam"}
 SENTIMENTS = {"positive", "neutral", "negative"}
@@ -55,22 +56,49 @@ def zu_bearbeiten(con):
     return offen
 
 
-def ki_fragen(client, model, prompt_vorlage, paket):
-    """Schickt ein Paket Kommentare an die KI und gibt die Antwort als Liste zurück."""
+def client_erstellen():
+    """Verbindung zum gewählten KI-Anbieter."""
+    if ANBIETER == "groq":
+        from openai import OpenAI  # Groq versteht dieselbe Schnittstelle wie OpenAI
+        return OpenAI(api_key=os.environ["GROQ_API_KEY"], base_url="https://api.groq.com/openai/v1")
+    from google import genai
+    return genai.Client(api_key=os.environ["GEMINI_API_KEY"])
+
+
+def eine_anfrage(client, model, prompt):
+    """Eine einzelne Anfrage an die KI. Gibt den Antworttext zurück."""
+    if ANBIETER == "groq":
+        antwort = client.chat.completions.create(
+            model=model,
+            messages=[{"role": "user", "content": prompt}],
+            temperature=0,
+            response_format={"type": "json_object"},
+        )
+        return antwort.choices[0].message.content
+    antwort = client.models.generate_content(
+        model=model,
+        contents=prompt,
+        config={"response_mime_type": "application/json", "temperature": 0},
+    )
+    return antwort.text
+
+
+def ki_fragen(client, modelle, prompt_vorlage, paket):
+    """Schickt ein Paket Kommentare an die KI. Klappt es nicht,
+    wird beim nächsten Versuch das nächste Modell aus der Liste genommen."""
     kommentare = json.dumps([{"id": i, "text": t} for i, t in paket], ensure_ascii=False)
     prompt = prompt_vorlage.replace("{comments}", kommentare)
     for versuch in range(1, VERSUCHE + 1):
+        model = modelle[(versuch - 1) % len(modelle)]
         try:
-            antwort = client.models.generate_content(
-                model=model,
-                contents=prompt,
-                config={"response_mime_type": "application/json", "temperature": 0},
-            )
-            return json.loads(antwort.text)
+            daten = json.loads(eine_anfrage(client, model, prompt))
+            if isinstance(daten, dict):          # erwartet: {"results": [...]}
+                daten = daten.get("results", [])
+            return daten, model
         except Exception as fehler:
-            print(f"    Versuch {versuch} fehlgeschlagen: {str(fehler)[:120]}")
-            time.sleep(10 * versuch)  # immer länger warten
-    return []
+            print(f"    Versuch {versuch} mit {model} fehlgeschlagen: {str(fehler)[:80]}")
+            time.sleep(20)
+    return [], None
 
 
 def speichern(con, comment_id, text, topic, sentiment, flag, reason, source, model):
@@ -84,10 +112,13 @@ def speichern(con, comment_id, text, topic, sentiment, flag, reason, source, mod
 
 
 def ergebnis_pruefen(con, ergebnis, texte, model):
-    """Prüft die Antwort der KI und wendet die Regel 'keine Nebenwirkung übersehen' an."""
+    """Prüft die Antwort der KI und wendet die Regel 'keine Nebenwirkung übersehen' an.
+    Gibt True zurück, wenn das Ergebnis gespeichert wurde."""
+    if not isinstance(ergebnis, dict):
+        return False
     comment_id = ergebnis.get("id")
     if comment_id not in texte:
-        return  # die KI hat eine ID erfunden -> ignorieren
+        return False  # die KI hat eine ID erfunden -> ignorieren
     text = texte[comment_id]
 
     topic = ergebnis.get("topic") if ergebnis.get("topic") in TOPICS else "other"
@@ -111,6 +142,7 @@ def ergebnis_pruefen(con, ergebnis, texte, model):
         source = "llm+keyword"
 
     speichern(con, comment_id, text, topic, sentiment, flag, reason, source, model)
+    return True
 
 
 def kommentare_auswerten(con):
@@ -118,26 +150,31 @@ def kommentare_auswerten(con):
     limit = os.environ.get("LLM_LIMIT")  # zum Testen: nur die ersten X Kommentare
     if limit:
         offen = offen[: int(limit)]
-    print(f"  KI: {len(offen)} Kommentare sind neu oder geändert")
+    print(f"  KI ({ANBIETER}): {len(offen)} Kommentare sind neu oder geändert")
     if not offen:
         return
 
     # Leere Kommentare brauchen keine KI
-    model = os.environ["GEMINI_MODEL"]
-    leer = [(i, t) for i, t in offen if t.strip() == ""]
-    for comment_id, text in leer:
-        speichern(con, comment_id, text, "other", "neutral", False, "Empty comment", "empty", "-")
+    for comment_id, text in offen:
+        if text.strip() == "":
+            speichern(con, comment_id, text, "other", "neutral", False, "Empty comment", "empty", "-")
     offen = [(i, t) for i, t in offen if t.strip() != ""]
 
-    client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
+    modelle = os.environ[f"{ANBIETER.upper()}_MODEL"].split(",")
+    client = client_erstellen()
     with open("prompt.txt", encoding="utf-8") as f:
         prompt_vorlage = f.read()
 
+    geschafft = 0
     for start in range(0, len(offen), PAKET_GROESSE):
         paket = offen[start : start + PAKET_GROESSE]
         texte = dict(paket)
-        for ergebnis in ki_fragen(client, model, prompt_vorlage, paket):
-            ergebnis_pruefen(con, ergebnis, texte, model)
+        ergebnisse, model = ki_fragen(client, modelle, prompt_vorlage, paket)
+        for ergebnis in ergebnisse:
+            if ergebnis_pruefen(con, ergebnis, texte, model):
+                geschafft += 1
         con.commit()  # nach jedem Paket speichern: bei einem Abbruch ist nichts verloren
-        print(f"    {min(start + PAKET_GROESSE, len(offen))} / {len(offen)} fertig")
-        time.sleep(PAUSE_SEKUNDEN) 
+        if not ergebnisse:
+            print("    Paket übersprungen, wird beim nächsten Start nachgeholt")
+        print(f"    {geschafft} / {len(offen)} ausgewertet")
+        time.sleep(PAUSE_SEKUNDEN)

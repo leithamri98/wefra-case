@@ -28,9 +28,10 @@ THE MOST IMPORTANT RULE: never miss a possible side effect.
 - The normal purpose of the product is NOT a side effect (for example "I fall asleep faster" for
   the sleep aid, or "the itching is gone" for the cream).
 
-Answer ONLY with a JSON list, one object per comment, in the same order, like this:
-[{"id": "CM000001", "topic": "side_effect", "sentiment": "negative",
-  "side_effect_flag": true, "reason": "Mentions dizziness after taking the tablet."}]
+Answer ONLY with a JSON object with the key "results": a list with one object per comment,
+in the same order, like this:
+{"results": [{"id": "CM000001", "topic": "side_effect", "sentiment": "negative",
+  "side_effect_flag": true, "reason": "Mentions dizziness after taking the tablet."}]}
 
 Comments:
 {comments}
